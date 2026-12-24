@@ -309,3 +309,87 @@ body {
     .logo-texto { font-size: 1.8rem; }
     .contenedor-img-card { height: 150px; }
 }
+/* =========================================
+   SECCIÓN SOBRE NOSOTROS Y SUCURSALES
+========================================= */
+.bloque-nosotros,
+.bloque-sucursales {
+    margin-top: 30px;
+    background: var(--blanco);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--sombra);
+}
+
+.bloque-nosotros h2,
+.bloque-sucursales h2 {
+    margin: 0 0 10px;
+    color: var(--azul-spin);
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.bloque-nosotros p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    color: var(--gris-oscuro);
+    text-align: center;
+}
+
+.grid-sucursales {
+    display: grid;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card-sucursal {
+    background: var(--celeste-claro);
+    border: 1px solid #d6e9fc;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.card-sucursal h3 {
+    margin: 0 0 6px;
+    color: var(--azul-spin);
+    font-size: 1.05rem;
+}
+
+.dir-sucursal {
+    margin: 0 0 12px;
+    font-size: 0.9rem;
+    color: var(--gris-oscuro);
+}
+
+.acciones-sucursal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.btn-sucursal {
+    flex: 1 1 130px;
+    text-align: center;
+    text-decoration: none;
+    padding: 9px 10px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn-sucursal:active { opacity: 0.85; }
+.btn-llamar { background: var(--blanco); color: var(--azul-spin); border: 1px solid var(--azul-spin); }
+.btn-wa { background: var(--verde-whatsapp); color: var(--blanco); }
+.btn-mapa { background: var(--azul-spin); color: var(--blanco); }
+
+/* En pantalla grande aprovecha mejor el ancho */
+@media (min-width: 768px) {
+    .contenedor-inicio {
+        max-width: 900px;
+    }
+    .grid-sucursales {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
